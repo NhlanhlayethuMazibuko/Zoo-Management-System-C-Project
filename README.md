@@ -22,6 +22,12 @@ A C# console application built with Three-Tier Architecture, Entity Framework Co
 2. Press CTRL + F5 to run.
 3. The database will be created automatically on first run.
 
+## Screenshots
+
+**Console menu and the dolphin demonstration**
+
+![Console menu and the dolphin demonstration](screenshots/run-output.png)
+
 ## Author
 Nhlanhlayethu Mazibuko  
 Student at Central University of Technology (CUT)
